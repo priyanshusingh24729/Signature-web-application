@@ -1,0 +1,43 @@
+{
+  "name": "signature-app-frontend",
+  "version": "1.0.0",
+  "description": "Document Signature App - MERN Stack Frontend",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "axios": "^1.6.2",
+    "tailwindcss": "^3.4.1",
+    "@tailwindcss/forms": "^0.5.7",
+    "@mui/material": "^5.14.12",
+    "@mui/icons-material": "^5.14.12",
+    "react-pdf": "^7.5.0",
+    "pdf-lib": "^1.17.1",
+    "react-signature-canvas": "^1.0.6",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "date-fns": "^2.30.0",
+    "zustand": "^4.4.2",
+    "react-hot-toast": "^2.4.1",
+    "js-file-download": "^0.4.3",
+    "pdfjs-dist": "^3.11.174",
+    "lucide-react": "^0.294.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.8",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src/"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
